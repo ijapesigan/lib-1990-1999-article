@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:08:15
+2026-12-06 03:18:07
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -52,6 +52,32 @@ estimator. *Econometrica*, *60*(4), 953.
 
 </div>
 
+<div id="ref-Arminger-Sobel-1990" class="csl-entry">
+
+Arminger, G., & Sobel, M. E. (1990). Pseudo-maximum likelihood
+estimation of mean and covariance structures with missing data. *Journal
+of the American Statistical Association*, *85*(409), 195–203.
+<https://doi.org/10.1080/01621459.1990.10475326>
+
+</div>
+
+<div id="ref-Bentler-Dudgeon-1996" class="csl-entry">
+
+Bentler, P. M., & Dudgeon, P. (1996). Covariance structure analysis:
+Statistical practice, theory, and directions. *Annual Review of
+Psychology*, *47*(1), 563–592.
+<https://doi.org/10.1146/annurev.psych.47.1.563>
+
+</div>
+
+<div id="ref-Bentler-Yuan-1999" class="csl-entry">
+
+Bentler, P. M., & Yuan, K.-H. (1999). Structural equation modeling with
+small samples: Test statistics. *Multivariate Behavioral Research*,
+*34*(2), 181–197. <https://doi.org/10.1207/s15327906mb340203>
+
+</div>
+
 <div id="ref-Berkey-Hoaglin-AntczakBouckoms-etal-1998"
 class="csl-entry">
 
@@ -96,11 +122,45 @@ Methodology*, *20*, 115. <https://doi.org/10.2307/271084>
 
 </div>
 
+<div id="ref-Bollen-Stine-1992" class="csl-entry">
+
+Bollen, K. A., & Stine, R. A. (1992). Bootstrapping goodness-of-fit
+measures in structural equation models. *Sociological Methods &
+Research*, *21*(2), 205–229.
+<https://doi.org/10.1177/0049124192021002004>
+
+</div>
+
+<div id="ref-Breckler-1990" class="csl-entry">
+
+Breckler, S. J. (1990). Applications of covariance structure modeling in
+psychology: Cause for concern? *Psychological Bulletin*, *107*(2),
+260–273. <https://doi.org/10.1037/0033-2909.107.2.260>
+
+</div>
+
+<div id="ref-Bring-1994" class="csl-entry">
+
+Bring, J. (1994). How to standardize regression coefficients. *The
+American Statistician*, *48*(3), 209–213.
+<https://doi.org/10.1080/00031305.1994.10476059>
+
+</div>
+
 <div id="ref-Celeux-Soromenho-1996" class="csl-entry">
 
 Celeux, G., & Soromenho, G. (1996). An entropy criterion for assessing
 the number of clusters in a mixture model. *Journal of Classification*,
 *13*(2), 195–212. <https://doi.org/10.1007/bf01246098>
+
+</div>
+
+<div id="ref-Chan-Yung-Bentler-1995" class="csl-entry">
+
+Chan, W., Yung, Y.-F., & Bentler, P. M. (1995). A note on using and
+unbiased weight matrix in the ADF test statistic. *Multivariate
+Behavioral Research*, *30*(4), 453–459.
+<https://doi.org/10.1207/s15327906mbr3004_1>
 
 </div>
 
@@ -140,6 +200,14 @@ meta-analysis of 137 personality traits and subjective well-being.
 
 </div>
 
+<div id="ref-DiCiccio-Efron-1996" class="csl-entry">
+
+DiCiccio, T. J., & Efron, B. (1996). Bootstrap confidence intervals.
+*Statistical Science*, *11*(3), 189–228.
+<https://doi.org/10.1214/ss/1032280214>
+
+</div>
+
 <div id="ref-Dishion-McMahon-1998" class="csl-entry">
 
 Dishion, T. J., & McMahon, R. J. (1998). Parental monitoring and the
@@ -167,6 +235,59 @@ Science*, *11*(2). <https://doi.org/10.1214/ss/1038425655>
 
 </div>
 
+<div id="ref-Fay-1994" class="csl-entry">
+
+Fay, R. E. (1994). \[Multiple-imputation inferences with uncongenial
+sources of input\]: comment. *Statistical Science*, *9*(4), 558–560.
+<https://doi.org/10.1214/ss/1177010270>
+
+</div>
+
+<div id="ref-Graf-Alf-1999" class="csl-entry">
+
+Graf, R. G., & Alf, E. F. (1999). Correlations redux: Asymptotic
+confidence limits for partial and squared multiple correlations.
+*Applied Psychological Measurement*, *23*(2), 116–119.
+<https://doi.org/10.1177/01466219922031239>
+
+</div>
+
+<div id="ref-Greenland-Maclure-Schlesselman-etal-1991"
+class="csl-entry">
+
+Greenland, S., Maclure, M., Schlesselman, J. J., Poole, C., &
+Morgenstern, H. (1991). Standardized regression coefficients: A further
+critique and review of some alternatives. *Epidemiology*, *2*(5),
+387–392. <https://doi.org/10.1097/00001648-199109000-00015>
+
+</div>
+
+<div id="ref-Harwell-Stone-Hsu-etal-1996" class="csl-entry">
+
+Harwell, M., Stone, C. A., Hsu, T.-C., & Kirisci, L. (1996). Monte Carlo
+studies in item response theory. *Applied Psychological Measurement*,
+*20*(2), 101–125. <https://doi.org/10.1177/014662169602000201>
+
+</div>
+
+<div id="ref-Headrick-Sawilowsky-1999" class="csl-entry">
+
+Headrick, T. C., & Sawilowsky, S. S. (1999). Simulating correlated
+multivariate nonnormal distributions: Extending the Fleishman power
+method. *Psychometrika*, *64*(1), 25–35.
+<https://doi.org/10.1007/bf02294317>
+
+</div>
+
+<div id="ref-Hernandez-Ramirez-Sanchez-1997" class="csl-entry">
+
+Hernández, J. A., Ramírez, G., & Sánchez, A. (1997). A high-level
+language program to obtain the bootstrap corrected ADF test statistic.
+*Behavior Research Methods, Instruments, & Computers*, *29*(2), 296–301.
+<https://doi.org/10.3758/bf03204830>
+
+</div>
+
 <div id="ref-Hoogland-Boomsma-1998" class="csl-entry">
 
 Hoogland, J. J., & Boomsma, A. (1998). Robustness studies in covariance
@@ -176,11 +297,27 @@ Methods & Research*, *26*(3), 329–367.
 
 </div>
 
+<div id="ref-Hu-Bentler-Kano-1992" class="csl-entry">
+
+Hu, L., Bentler, P. M., & Kano, Y. (1992). Can test statistics in
+covariance structure analysis be trusted? *Psychological Bulletin*,
+*112*(2), 351–362. <https://doi.org/10.1037/0033-2909.112.2.351>
+
+</div>
+
 <div id="ref-Kenny-Zautra-1995" class="csl-entry">
 
 Kenny, D. A., & Zautra, A. (1995). The trait-state-error model for
 multiwave data. *Journal of Consulting and Clinical Psychology*,
 *63*(1), 52–59. <https://doi.org/10.1037/0022-006x.63.1.52>
+
+</div>
+
+<div id="ref-Koning-Neudecker-Wansbeek-1992" class="csl-entry">
+
+Koning, R. H., Neudecker, H., & Wansbeek, T. (1992). Unbiased estimation
+of fourth-order matrix moments. *Linear Algebra and Its Applications*,
+*160*(1992), 163–174. <https://doi.org/10.1016/0024-3795(92)90445-g>
 
 </div>
 
@@ -225,6 +362,40 @@ prevention studies. *Evaluation Review*, *17*(2), 144–158.
 
 </div>
 
+<div id="ref-Markowski-Markowski-1990" class="csl-entry">
+
+Markowski, C. A., & Markowski, E. P. (1990). Conditions for the
+effectiveness of a preliminary test of variance. *The American
+Statistician*, *44*(4), 322–326.
+<https://doi.org/10.1080/00031305.1990.10475752>
+
+</div>
+
+<div id="ref-McDonald-1997" class="csl-entry">
+
+McDonald, R. P. (1997). Haldane’s lungs: A case study in path analysis.
+*Multivariate Behavioral Research*, *32*(1), 1–38.
+<https://doi.org/10.1207/s15327906mbr3201_1>
+
+</div>
+
+<div id="ref-Meng-1994" class="csl-entry">
+
+Meng, X.-L. (1994). \[Multiple-imputation inferences with uncongenial
+sources of input\]: rejoinder. *Statistical Science*, *9*(4), 566–573.
+<https://doi.org/10.1214/ss/1177010274>
+
+</div>
+
+<div id="ref-Muthen-Khoo-1998" class="csl-entry">
+
+Muthen, B. O., & Khoo, S.-T. (1998). Longitudinal studies of achievement
+growth using latent variable modeling. *Learning and Individual
+Differences*, *10*(2), 73–101.
+<https://doi.org/10.1016/s1041-6080(99)80135-6>
+
+</div>
+
 <div id="ref-Muthen-Curran-1997" class="csl-entry">
 
 Muthén, B. O., & Curran, P. J. (1997). General longitudinal modeling of
@@ -239,6 +410,22 @@ framework for analysis and power estimation. *Psychological Methods*,
 Muthén, B. O., & Shedden, K. (1999). Finite mixture modeling with
 mixture outcomes using the EM algorithm. *Biometrics*, *55*(2), 463–469.
 <https://doi.org/10.1111/j.0006-341x.1999.00463.x>
+
+</div>
+
+<div id="ref-Neale-Miller-1997" class="csl-entry">
+
+Neale, M. C., & Miller, M. B. (1997). The use of likelihood-based
+confidence intervals in genetic models. *Behavior Genetics*, *27*(2),
+113–120. <https://doi.org/10.1023/a:1025681223921>
+
+</div>
+
+<div id="ref-Newman-Browner-1991" class="csl-entry">
+
+Newman, T. B., & Browner, W. S. (1991). In defense of standardized
+regression coefficients. *Epidemiology*, *2*(5), 383–386.
+<https://doi.org/10.1097/00001648-199109000-00014>
 
 </div>
 
@@ -275,6 +462,23 @@ Politis, D. N., & Romano, J. P. (1994). The stationary bootstrap.
 
 </div>
 
+<div id="ref-Reis-Stiller-1992" class="csl-entry">
+
+Reis, H. T., & Stiller, J. (1992). Publication trends in JPSP: A
+three-decade review. *Personality and Social Psychology Bulletin*,
+*18*(4), 465–472. <https://doi.org/10.1177/0146167292184011>
+
+</div>
+
+<div id="ref-Reise-Widaman-Pugh-1993" class="csl-entry">
+
+Reise, S. P., Widaman, K. F., & Pugh, R. H. (1993). Confirmatory factor
+analysis and item response theory: Two approaches for exploring
+measurement invariance. *Psychological Bulletin*, *114*(3), 552–566.
+<https://doi.org/10.1037/0033-2909.114.3.552>
+
+</div>
+
 <div id="ref-Robey-Barcikowski-1992" class="csl-entry">
 
 Robey, R. R., & Barcikowski, R. S. (1992). Type I error and the number
@@ -292,6 +496,22 @@ exchangeability for direct and indirect effects. *Epidemiology*, *3*(2),
 
 </div>
 
+<div id="ref-Rubin-1996" class="csl-entry">
+
+Rubin, D. B. (1996). Multiple imputation after 18+ years. *Journal of
+the American Statistical Association*, *91*(434), 473–489.
+<https://doi.org/10.1080/01621459.1996.10476908>
+
+</div>
+
+<div id="ref-Rubin-Schenker-1991" class="csl-entry">
+
+Rubin, D. B., & Schenker, N. (1991). Multiple imputation in health-care
+databases: An overview and some applications. *Statistics in Medicine*,
+*10*(4), 585–598. <https://doi.org/10.1002/sim.4780100410>
+
+</div>
+
 <div id="ref-Saunders-Assland-Babor-etal-1993" class="csl-entry">
 
 <span class="nocase">Saunders, J. B., Aasland, O. G., Babor, T. F., de
@@ -300,6 +520,66 @@ Use Disorders Identification Test (AUDIT): <span class="nocase">WHO
 Collaborative Project on Early Detection of Persons with Harmful Alcohol
 Consumption-II</span>. *Addiction*, *88*(6), 791–804.
 <https://doi.org/10.1111/j.1360-0443.1993.tb02093.x>
+
+</div>
+
+<div id="ref-Sawilowsky-Blair-1992" class="csl-entry">
+
+Sawilowsky, S. S., & Blair, R. C. (1992). A more realistic look at the
+robustness and type II error properties of the $t$ test to departures
+from population normality. *Psychological Bulletin*, *111*(2), 352–360.
+<https://doi.org/10.1037/0033-2909.111.2.352>
+
+</div>
+
+<div id="ref-Schafer-1999" class="csl-entry">
+
+Schafer, J. L. (1999). Multiple imputation: A primer. *Statistical
+Methods in Medical Research*, *8*(1), 3–15.
+<https://doi.org/10.1177/096228029900800102>
+
+</div>
+
+<div id="ref-Schafer-1994" class="csl-entry">
+
+Schafer, J. L. (1994). \[Multiple-imputation inferences with uncongenial
+sources of input\]: comment. *Statistical Science*, *9*(4), 560–561.
+<https://doi.org/10.1214/ss/1177010271>
+
+</div>
+
+<div id="ref-Schafer-Olsen-1998" class="csl-entry">
+
+Schafer, J. L., & Olsen, M. K. (1998). Multiple imputation for
+multivariate missing-data problems: A data analyst’s perspective.
+*Multivariate Behavioral Research*, *33*(4), 545–571.
+<https://doi.org/10.1207/s15327906mbr3304_5>
+
+</div>
+
+<div id="ref-Schenker-Taylor-1996" class="csl-entry">
+
+Schenker, N., & Taylor, J. M. G. (1996). Partially parametric techniques
+for multiple imputation. *Computational Statistics & Data Analysis*,
+*22*(4), 425–446. <https://doi.org/10.1016/0167-9473(95)00057-7>
+
+</div>
+
+<div id="ref-Schinka-LaLone-Broeckel-1997" class="csl-entry">
+
+Schinka, J. A., LaLone, L., & Broeckel, J. A. (1997). Statistical
+methods in personality assessment research. *Journal of Personality
+Assessment*, *68*(3), 487–496.
+<https://doi.org/10.1207/s15327752jpa6803_2>
+
+</div>
+
+<div id="ref-Schmidt-1996" class="csl-entry">
+
+Schmidt, F. L. (1996). Statistical significance testing and cumulative
+knowledge in psychology: Implications for training of researchers.
+*Psychological Methods*, *1*(2), 115–129.
+<https://doi.org/10.1037/1082-989x.1.2.115>
 
 </div>
 
@@ -319,6 +599,24 @@ Shapiro, A., & Browne, M. W. (1990). On the treatment of correlation
 structures as covariance structures. *Linear Algebra and Its
 Applications*, *127*, 567–587.
 <https://doi.org/10.1016/0024-3795(90)90362-g>
+
+</div>
+
+<div id="ref-Skinner-1994" class="csl-entry">
+
+Skinner, C. (1994). \[Multiple-imputation inferences with uncongenial
+sources of input\]: comment. *Statistical Science*, *9*(4), 561–563.
+<https://doi.org/10.1214/ss/1177010272>
+
+</div>
+
+<div id="ref-Steiger-Fouladi-1992" class="csl-entry">
+
+Steiger, J. H., & Fouladi, R. T. (1992). $R^2$: A computer program for
+interval estimation, power calculations, sample size estimation, and
+hypothesis testing in multiple regression. *Behavior Research Methods,
+Instruments, & Computers*, *24*(4), 581–582.
+<https://doi.org/10.3758/bf03203611>
 
 </div>
 
@@ -390,6 +688,59 @@ Wilkinson, L., & Task Force on Statistical Inference. (1999).
 Statistical methods in psychology journals: Guidelines and explanations.
 *American Psychologist*, *54*(8), 594–604.
 <https://doi.org/10.1037/0003-066x.54.8.594>
+
+</div>
+
+<div id="ref-Yuan-Bentler-1998a" class="csl-entry">
+
+Yuan, K.-H., & Bentler, P. M. (1998a). Normal theory based test
+statistics in structural equation modelling. *British Journal of
+Mathematical and Statistical Psychology*, *51*(2), 289–309.
+<https://doi.org/10.1111/j.2044-8317.1998.tb00682.x>
+
+</div>
+
+<div id="ref-Yuan-Bentler-1998b" class="csl-entry">
+
+Yuan, K.-H., & Bentler, P. M. (1998b). Structural equation modeling with
+robust covariances. *Sociological Methodology*, *28*(1), 363–396.
+<https://doi.org/10.1111/0081-1750.00052>
+
+</div>
+
+<div id="ref-Yung-Bentler-1994" class="csl-entry">
+
+Yung, Y.-F., & Bentler, P. M. (1994). Bootstrap-corrected ADF test
+statistics in covariance structure analysis. *British Journal of
+Mathematical and Statistical Psychology*, *47*(1), 63–84.
+<https://doi.org/10.1111/j.2044-8317.1994.tb01025.x>
+
+</div>
+
+<div id="ref-Zaslavsky-1994" class="csl-entry">
+
+Zaslavsky, A. M. (1994). \[Multiple-imputation inferences with
+uncongenial sources of input\]: Comment: Using the full toolkit.
+*Statistical Science*, *9*(4), 563–565.
+<https://doi.org/10.1214/ss/1177010273>
+
+</div>
+
+<div id="ref-Zhang-Boos-1992" class="csl-entry">
+
+Zhang, J., & Boos, D. D. (1992). Bootstrap critical values for testing
+homogeneity of covariance matrices. *Journal of the American Statistical
+Association*, *87*(418), 425–429.
+<https://doi.org/10.1080/01621459.1992.10475222>
+
+</div>
+
+<div id="ref-Zimmerman-1998" class="csl-entry">
+
+Zimmerman, D. W. (1998). Invalidation of parametric and nonparametric
+statistical tests by concurrent violation of two assumptions. *The
+Journal of Experimental Education*, *67*(1), 55–68.
+<https://doi.org/10.1080/00220979809598344>
 
 </div>
 
