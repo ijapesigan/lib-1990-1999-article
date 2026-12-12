@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-08 20:26:43
+2026-12-12 16:47:28
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -259,6 +259,15 @@ Greenland, S., Maclure, M., Schlesselman, J. J., Poole, C., &
 Morgenstern, H. (1991). Standardized regression coefficients: A further
 critique and review of some alternatives. *Epidemiology*, *2*(5),
 387–392. <https://doi.org/10.1097/00001648-199109000-00015>
+
+</div>
+
+<div id="ref-Hamerle-Nagl-Singer-1991" class="csl-entry">
+
+Hamerle, A., Nagl, W., & Singer, H. (1991). Problems with the estimation
+of stochastic differential equations using structural equations models.
+*The Journal of Mathematical Sociology*, *16*(3), 201–220.
+<https://doi.org/10.1080/0022250x.1991.9990088>
 
 </div>
 
