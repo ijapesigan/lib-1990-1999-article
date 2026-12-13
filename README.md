@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-12 18:08:46
+2026-12-13 04:29:47
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -161,6 +161,14 @@ Chan, W., Yung, Y.-F., & Bentler, P. M. (1995). A note on using and
 unbiased weight matrix in the ADF test statistic. *Multivariate
 Behavioral Research*, *30*(4), 453–459.
 <https://doi.org/10.1207/s15327906mbr3004_1>
+
+</div>
+
+<div id="ref-Cicchetti-Rogosch-1996" class="csl-entry">
+
+Cicchetti, D., & Rogosch, F. A. (1996). Equifinality and multifinality
+in developmental psychopathology. *Development and Psychopathology*,
+*8*(4), 597–600. <https://doi.org/10.1017/s0954579400007318>
 
 </div>
 
@@ -599,6 +607,15 @@ Johnston, L. D. (1996). Getting drunk and growing up: Trajectories of
 frequent binge drinking during the transition to young adulthood.
 *Journal of Studies on Alcohol*, *57*(3), 289–304.
 <https://doi.org/10.15288/jsa.1996.57.289>
+
+</div>
+
+<div id="ref-Schurz-1999" class="csl-entry">
+
+Schurz, H. (1999). Preservation of probabilistic laws through Euler
+methods for Ornstein–Uhlenbeck process. *Stochastic Analysis and
+Applications*, *17*(3), 463–486.
+<https://doi.org/10.1080/07362999908809613>
 
 </div>
 
