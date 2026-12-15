@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:37:18
+2026-12-15 20:06:47
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -49,6 +49,15 @@ Andrews, D. W. K., & Monahan, J. C. (1992). An improved
 heteroskedasticity and autocorrelation consistent covariance matrix
 estimator. *Econometrica*, *60*(4), 953.
 <https://doi.org/10.2307/2951574>
+
+</div>
+
+<div id="ref-Angrist-Imbens-Rubin-1996" class="csl-entry">
+
+Angrist, J. D., Imbens, G. W., & Rubin, D. B. (1996). Identification of
+causal effects using instrumental variables. *Journal of the American
+Statistical Association*, *91*(434), 444–455.
+<https://doi.org/10.1080/01621459.1996.10476902>
 
 </div>
 
@@ -199,6 +208,15 @@ alcohol use. *Journal of Personality and Social Psychology*, *69*(5),
 
 </div>
 
+<div id="ref-DAgostino-1998" class="csl-entry">
+
+D’Agostino, R. B. (1998). Propensity score methods for bias reduction in
+the comparison of a treatment to a non-randomized control group.
+*Statistics in Medicine*, *17*(19), 2265–2281.
+[https://doi.org/10.1002/(sici)1097-0258(19981015)17:19\<2265::aid-sim918\>3.0.co;2-b](https://doi.org/10.1002/(sici)1097-0258(19981015)17:19<2265::aid-sim918>3.0.co;2-b)
+
+</div>
+
 <div id="ref-DeNeve-Cooper-1998" class="csl-entry">
 
 DeNeve, K. M., & Cooper, H. (1998). The happy personality: A
@@ -335,6 +353,13 @@ multiwave data. *Journal of Consulting and Clinical Psychology*,
 Koning, R. H., Neudecker, H., & Wansbeek, T. (1992). Unbiased estimation
 of fourth-order matrix moments. *Linear Algebra and Its Applications*,
 *160*(1992), 163–174. <https://doi.org/10.1016/0024-3795(92)90445-g>
+
+</div>
+
+<div id="ref-Lehmann-1999b" class="csl-entry">
+
+Lehmann, E. L. (1999). “Student” and small-sample theory. *Statistical
+Science*, *14*(4), 418–426. <https://doi.org/10.1214/ss/1009212520>
 
 </div>
 
@@ -526,6 +551,14 @@ the American Statistical Association*, *91*(434), 473–489.
 Rubin, D. B., & Schenker, N. (1991). Multiple imputation in health-care
 databases: An overview and some applications. *Statistics in Medicine*,
 *10*(4), 585–598. <https://doi.org/10.1002/sim.4780100410>
+
+</div>
+
+<div id="ref-Ryff-Singer-1996" class="csl-entry">
+
+Ryff, C. D., & Singer, B. (1996). Psychological well-being: Meaning,
+measurement, and implications for psychotherapy research. *Psychotherapy
+and Psychosomatics*, *65*(1), 14–23. <https://doi.org/10.1159/000289026>
 
 </div>
 
