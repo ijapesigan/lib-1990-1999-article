@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-15 20:10:22
+2026-12-24 02:00:36
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -67,6 +67,15 @@ Arminger, G., & Sobel, M. E. (1990). Pseudo-maximum likelihood
 estimation of mean and covariance structures with missing data. *Journal
 of the American Statistical Association*, *85*(409), 195–203.
 <https://doi.org/10.1080/01621459.1990.10475326>
+
+</div>
+
+<div id="ref-BarLev-Reiser-1999" class="csl-entry">
+
+Bar-Lev, S. K., & Reiser, B. (1999). On confidence intervals for
+nonmonotone parametric functions and an application to the squared mean
+of the normal distribution. *Statistical Papers*, *40*(1), 89–98.
+<https://doi.org/10.1007/bf02927112>
 
 </div>
 
