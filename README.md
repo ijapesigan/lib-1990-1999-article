@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-24 02:04:57
+2026-12-27 11:34:41
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -422,6 +422,14 @@ Statistician*, *44*(4), 322–326.
 
 </div>
 
+<div id="ref-Mathias-1996" class="csl-entry">
+
+Mathias, R. (1996). A chain rule for matrix functions and applications.
+*SIAM Journal on Matrix Analysis and Applications*, *17*(3), 610–620.
+<https://doi.org/10.1137/s0895479895283409>
+
+</div>
+
 <div id="ref-McDonald-1997" class="csl-entry">
 
 McDonald, R. P. (1997). Haldane’s lungs: A case study in path analysis.
@@ -461,6 +469,14 @@ framework for analysis and power estimation. *Psychological Methods*,
 Muthén, B. O., & Shedden, K. (1999). Finite mixture modeling with
 mixture outcomes using the EM algorithm. *Biometrics*, *55*(2), 463–469.
 <https://doi.org/10.1111/j.0006-341x.1999.00463.x>
+
+</div>
+
+<div id="ref-Najfeld-Havel-1995" class="csl-entry">
+
+Najfeld, I., & Havel, T. F. (1995). Derivatives of the matrix
+exponential and their computation. *Advances in Applied Mathematics*,
+*16*(3), 321–375. <https://doi.org/10.1006/aama.1995.1017>
 
 </div>
 
