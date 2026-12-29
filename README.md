@@ -1,7 +1,7 @@
 lib-1990-1999-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-27 11:39:13
+2026-12-29 05:49:10
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -346,6 +346,14 @@ Methods & Research*, *26*(3), 329–367.
 Hu, L., Bentler, P. M., & Kano, Y. (1992). Can test statistics in
 covariance structure analysis be trusted? *Psychological Bulletin*,
 *112*(2), 351–362. <https://doi.org/10.1037/0033-2909.112.2.351>
+
+</div>
+
+<div id="ref-Huitema-McKean-1991" class="csl-entry">
+
+Huitema, B. E., & McKean, J. W. (1991). Autocorrelation estimation and
+inference with small samples. *Psychological Bulletin*, *110*(2),
+291–304. <https://doi.org/10.1037/0033-2909.110.2.291>
 
 </div>
 
